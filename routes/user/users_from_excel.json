@@ -1,0 +1,18 @@
+[
+    {
+        "userId": "M4225",
+        "firstName": "Maniratnam",
+        "lastName": "Rajalingam",
+        "emailId": "maniratnam.rajalingam@srmtech.com",
+        "_id": "68cbec78400dd9abf198ff12",
+        "__v": 0
+    },
+    {
+        "userId": "P4225",
+        "firstName": "Pranjal",
+        "lastName": "Mishra",
+        "emailId": "pranjal123@srmtech.com",
+        "_id": "68cbec78400dd9abf198ff13",
+        "__v": 0
+    }
+]

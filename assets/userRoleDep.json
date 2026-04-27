@@ -1,0 +1,72 @@
+[
+    {
+        "userRole": "Super Admin",
+        "userDepartment": "SRM President Office",
+        "level": 1
+    },
+    {
+        "userRole": "SRMTECH",
+        "userDepartment": "Admin Office",
+        "level": 2
+    },
+    {
+        "userRole": "CEO",
+        "userDepartment": "CEO Office",
+        "level": 3
+    },
+    {
+        "userRole": "Vice President",
+        "userDepartment": "Finane",
+        "level": 4
+    },
+    {
+        "userRole": "Vice President",
+        "userDepartment": "Digital Practice",
+        "level": 4
+    },
+    {
+        "userRole": "Sr Director",
+        "userDepartment": "Digital Practice",
+        "level": 5
+    },
+    {
+        "userRole": "Project Manager",
+        "userDepartment": "Digital Practice",
+        "level": 6
+    },
+    {
+        "userRole": "Data Analyst",
+        "userDepartment": "Digital Practice",
+        "level": 7
+    },
+    {
+        "userRole": "General Manager",
+        "userDepartment": "Administration",
+        "level": 4
+    },
+    {
+        "userRole": "HR Officer",
+        "userDepartment": "Administration",
+        "level": 5
+    },
+    {
+        "userRole": "GPEMC",
+        "userDepartment": "Admin",
+        "level": 2
+    },
+    {
+        "userRole": "Senior Manager",
+        "userDepartment": "Administration",
+        "level": 3
+    },
+    {
+        "userRole": "Finance",
+        "userDepartment": "Finance",
+        "level": 4
+    },
+    {
+        "userRole": "Senior Manager",
+        "userDepartment": "Administration",
+        "level": 3
+    }
+]

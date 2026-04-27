@@ -1,0 +1,86 @@
+[
+    {
+        "_id": "68cce819296f4c0ba81088a6",
+        "userRole": "Super Admin",
+        "userDepartment": "SRM President Office",
+        "level": 1
+    },
+    {
+        "_id": "68cce819296f4c0ba81088a7",
+        "userRole": "SRMTECH",
+        "userDepartment": "Admin Office",
+        "level": 2
+    },
+    {
+        "_id": "68cce819296f4c0ba81088a8",
+        "userRole": "CEO",
+        "userDepartment": "CEO Office",
+        "level": 3
+    },
+    {
+        "_id": "68cce819296f4c0ba81088a9",
+        "userRole": "Vice President",
+        "userDepartment": "Finane",
+        "level": 4
+    },
+    {
+        "_id": "68cce819296f4c0ba81088aa",
+        "userRole": "Vice President",
+        "userDepartment": "Digital Practice",
+        "level": 4
+    },
+    {
+        "_id": "68cce819296f4c0ba81088ab",
+        "userRole": "Sr Director",
+        "userDepartment": "Digital Practice",
+        "level": 5
+    },
+    {
+        "_id": "68cce819296f4c0ba81088ac",
+        "userRole": "Project Manager",
+        "userDepartment": "Digital Practice",
+        "level": 6
+    },
+    {
+        "_id": "68cce819296f4c0ba81088ad",
+        "userRole": "Data Analyst",
+        "userDepartment": "Digital Practice",
+        "level": 7
+    },
+    {
+        "_id": "68cce819296f4c0ba81088ae",
+        "userRole": "General Manager",
+        "userDepartment": "Administration",
+        "level": 4
+    },
+    {
+        "_id": "68cce819296f4c0ba81088af",
+        "userRole": "HR Officer",
+        "userDepartment": "Administration",
+        "level": 5
+    },
+    {
+        "_id": "68cce819296f4c0ba81088b0",
+        "userRole": "GPEMC",
+        "userDepartment": "Admin",
+        "level": 2
+    },
+    {
+        "_id": "68cce819296f4c0ba81088b1",
+        "userRole": "Senior Manager",
+        "userDepartment": "Administration",
+        "level": 3
+    },
+    {
+        "_id": "68cce819296f4c0ba81088b2",
+        "userRole": "Finance",
+        "userDepartment": "Finance",
+        "level": 4
+    },
+    {
+        "_id": "68cce819296f4c0ba81088b3",
+        "userRole": "Senior Manager",
+        "userDepartment": "Administration",
+        "level": 3
+    }
+]
